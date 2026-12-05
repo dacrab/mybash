@@ -38,3 +38,5 @@ done
 
 export DOTFILES_DIR="${DOTFILES_DIR:-$HOME/dotfiles}"
 export DEV_DIR="${DEV_DIR:-$HOME/Documents/GitHub}"
+export STRIPE_CONFIG_DIR="${STRIPE_CONFIG_DIR:-$HOME/.config/stripe}"
+export STRIPE_DIR="${STRIPE_DIR:-$HOME/.stripe}"

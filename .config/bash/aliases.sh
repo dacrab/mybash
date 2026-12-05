@@ -1,5 +1,5 @@
 # shellcheck shell=bash
-# ----- Aliases: Files & Navigation -----
+# Files & navigation
 has eza && alias ls='eza -a -1 --icons --group-directories-first'
 has bat && alias cat='bat'
 alias grep='grep --color=auto --exclude-dir={.git,node_modules,vendor,build,dist}'
@@ -11,17 +11,17 @@ alias reload='source ~/.bashrc'
 alias dot='cd "$DOTFILES_DIR"'
 alias dev='cd "$DEV_DIR"'
 
-# ----- Aliases: File Safety -----
+# File safety
 alias cp='cp -i'
 alias mv='mv -i'
 has trash && alias rm='trash'
 alias mkdir='mkdir -pv'
 
-# ----- Aliases: Text & Editors -----
+# Text & editors
 has nvim && { alias vim='nvim'; alias vi='nvim'; }
 has tree  && alias tree='tree -C'
 
-# ----- Aliases: System -----
+# System
 has duf    && alias df='duf'
 has dust   && alias du='dust'
 alias free='free -h'
@@ -35,19 +35,19 @@ alias reboot='systemctl reboot'
 alias py='python3'
 alias diff='diff --color=auto'
 
-# ----- Aliases: Network -----
+# Network
 alias ip='ip -c'
 alias ping='ping -c 5'
 alias wget='wget -c'
 alias curl='curl -L'
 
-# ----- Aliases: Scripts -----
+# Scripts
 has topgrade && alias update='topgrade'
 
-# ----- Aliases: Dev Tools -----
+# Dev tools
 has gh  && alias gcl='gh repo clone'
 has opencode && alias ai='opencode --auto'
 has adb && alias adbsh='adb shell'
 
-# ----- Misc -----
-has docker && alias stripe='docker run --rm -it -v "$HOME/.config/stripe:/root/.config/stripe" -v "$HOME/.stripe:/root/.stripe" stripe/stripe-cli:latest'
+# Misc
+has docker && alias stripe='docker run --rm -it -v "$STRIPE_CONFIG_DIR:/root/.config/stripe" -v "$STRIPE_DIR:/root/.stripe" stripe/stripe-cli:latest'

@@ -7,8 +7,10 @@ for f in "$HOME/.config/bash"/{env,aliases,functions,hooks}.sh; do
 done
 
 # Lives outside the repo; never commit it.
-[[ -r "$HOME/.secrets.env" ]] && . "$HOME/.secrets.env"
+SECRETS_FILE="${SECRETS_FILE:-$HOME/.secrets.env}"
+[[ -r "$SECRETS_FILE" ]] && . "$SECRETS_FILE"
 
 . "$HOME/.local/bin/env"
 
-export GOTOOLCHAIN=auto
+export GOTOOLCHAIN="${GOTOOLCHAIN:-auto}"
+export LIBVIRT_DEFAULT_URI="${LIBVIRT_DEFAULT_URI:-qemu:///system}"

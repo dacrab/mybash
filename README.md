@@ -9,7 +9,7 @@ My personal Bash setup — shell config plus a Starship prompt. It's part of [da
 | `.bashrc` | Thin entry point; loads the files below |
 | `.config/bash/env.sh` | History, folder locations, PATH, default editor |
 | `.config/bash/aliases.sh` | All shell shortcuts (`ls`, `cat`, `update`, ...) |
-| `.config/bash/functions.sh` | Shell functions: `y` (Yazi with cd-on-exit) and `ai` (OpenCode) |
+| `.config/bash/functions.sh` | Shell functions: `y` (Yazi with cd-on-exit) |
 | `.config/bash/hooks.sh` | Starts shell tools (prompt, zoxide, atuin, fzf) |
 | `.config/navi/config.yaml` | Where navi looks for cheatsheets |
 | `.config/navi/cheats/my.cheat` | Your personal cheatsheet — add commands you keep forgetting |
@@ -19,7 +19,7 @@ My personal Bash setup — shell config plus a Starship prompt. It's part of [da
 
 ## Shortcuts
 
-`ai` launches OpenCode with `--auto`; `y` opens Yazi and changes to its last directory.
+`ai` is an alias for `opencode --auto`; `y` opens Yazi and changes to its last directory.
 
 ## Install
 

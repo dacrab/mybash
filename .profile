@@ -7,4 +7,6 @@
 [ -f "$HOME/.atuin/bin/env" ] && . "$HOME/.atuin/bin/env"
 
 # Lives outside the repo; never commit it.
-[ -r "$HOME/.secrets.env" ] && . "$HOME/.secrets.env"
+SECRETS_FILE="${SECRETS_FILE:-$HOME/.secrets.env}"
+# shellcheck source=/dev/null
+[ -r "$SECRETS_FILE" ] && . "$SECRETS_FILE"
